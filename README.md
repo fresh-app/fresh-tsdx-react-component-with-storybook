@@ -1,3 +1,8 @@
+> [!WARNING]
+> **This template is retired.** [Fresh App Factory](https://fresh-app.github.io/) no longer updates this repository because TSDX is no longer maintained and its generator fails on recent Node.js versions, and the repository is archived.
+>
+> For a fresh TypeScript library, use [fresh-tsdown-lib](https://github.com/fresh-app/fresh-tsdown-lib) instead. See [fresh-app.github.io](https://fresh-app.github.io/) for all current templates.
+
 # TSDX React w/ Storybook User Guide
 
 Congrats! You just saved yourself hours of work by bootstrapping this project with TSDX. Let’s get you oriented with what’s here and how to use it.
